@@ -1,0 +1,19 @@
+# Keil / IDE generated output
+Objects/
+Listings/
+*.uvgui.*
+*.uvguix.*
+*.uvopt
+*.uvoptx
+*.o
+*.obj
+*.crf
+*.lst
+*.map
+*.lnp
+*.bak
+# Word originals and OS files
+*.doc
+*.docx
+Thumbs.db
+.DS_Store
